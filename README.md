@@ -32,7 +32,7 @@ An interactive birthday greeting card built using an Arduino Uno, passive piezo 
 
 ## Demonstration
 
-(Add photos and GIFs here)
+Refer the images file for circuit diagram
 
 ## Future Improvements
 
